@@ -12,7 +12,7 @@ topbox-farge: 00617f
 contentbox-farge: ffff;
 contentbox-skygge: 0px 0px 100px 0px rgba(50, 50, 50, 1)
 
-bakgrunn: ./assets/img/bakgrunn.jpg
+bakgrunn: ./assets/img/DSC_5337.JPG
 bakgrunn-farge: 
 
 #Farge tekst
