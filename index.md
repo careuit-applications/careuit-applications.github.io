@@ -10,8 +10,8 @@ CARE collects several types of research data, including questionnaire responses 
 Applications should include a research protocol describing the research objectives, research questions, methods, requested data, and planned publications. All research must comply with the applicable ethical, legal, and data protection requirements.
 
 ## How to apply
-- Fill out the application form found [here](https://careuit-applications.github.io/blob/main/assets/CAREtracksdata_application_template_2025.docx).
-- Describe the project and publication plan using the template found here
+- Fill out the application form found [here](https://raw.githubusercontent.com/careuit-applications/careuit-applications.github.io/main/assets/CAREtracksdata_application_template_2025.docx).
+- Describe the project and publication plan using the template found [here](https://raw.githubusercontent.com/careuit-applications/careuit-applications.github.io/main/assets/Project_protocol_GPStracks_2025.10.20.docx)
 
 ## Contact
 - [Andrea Mannberg](https://uit.no/ansatte/andrea.mannberg){:target="blank"}
